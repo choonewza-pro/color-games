@@ -1,0 +1,6 @@
+{
+  "name": "Color Kids Lab",
+  "description": "สอนและสอบเรื่องสีภาษาอังกฤษ ครบ 4 ทักษะ (ฟัง-พูด-อ่าน-เขียน) สำหรับเด็กและห้องเรียน",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
